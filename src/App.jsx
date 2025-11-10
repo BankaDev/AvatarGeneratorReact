@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+  import { ToastContainer, toast } from 'react-toastify';
 import 'remixicon/fonts/remixicon.css'
 import 'animate.css';
 
@@ -84,9 +85,17 @@ const generate = () => {
     a.remove();
   }
 
-  const copy= (url){
-    const imgUrl=navigator.clipboard.writeText(url)
-  }
+const copy = (url) => {
+  navigator.clipboard
+    .writeText(url)
+    .then(() => {
+      toast.success("Copied to clipboard!");
+    })
+    .catch((err) => {
+      toast.error("Failed to copy!");
+    });
+};
+
 
   useEffect(()=>{
     generate();
@@ -126,6 +135,7 @@ const generate = () => {
           </button>
         </div>
       </div>
+       <ToastContainer />
     </div>
    
   )
