@@ -1,4 +1,5 @@
 import React from "react";
+import 'remixicon/fonts/remixicon.css'
 
 const App =() =>{
   return (
@@ -23,11 +24,24 @@ const App =() =>{
           </select>
 
           <div className="bg-slate-900/60 w-full p-3 rounded-xl">
-              
+              https://test.com
             </div>
         </div>
 
-        
+        <div className="flex w-full gap-4">
+          <button className="flex-1 bg-gradient-to-r from-rose-500 to-orange-600 font-medium rounded-lg py-2 hover:scale-105 transition-transform">
+            <i className="ri-arrow-right-up-line mr-1"></i>
+            Change
+          </button>
+            <button className="flex-1 bg-gradient-to-r from-green-500 to-cyan-600 font-medium rounded-lg py-2 hover:scale-105 transition-transform">
+            <i className="ri-download-line mr-1"></i>
+            Download
+          </button>
+            <button className="flex-1 bg-gradient-to-r from-orange-500 to-amber-600 font-medium rounded-lg py-2 hover:scale-105 transition-transform">
+            <i className="ri-file-copy-line mr-1"></i>
+            Copy
+          </button>
+        </div>
 
       </div>
     </div>    
